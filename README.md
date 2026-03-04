@@ -70,10 +70,10 @@ sudo apt install apache2
 sudo systemctl status apache2
 
 en el principal 
-echo "<h1> hola server 1, MASTER</h1" sudo tee /var/www/html/index.html
+echo "<h1>  server 1, MASTER</h1" sudo tee /var/www/html/index.html
 
 EN EL SERVIDOR 2 CLONE
-echo "<h1> hola server 2, BACKUP</h1" sudo tee /var/www/html/index.html
+echo "<h1>  server 2, BACKUP</h1" sudo tee /var/www/html/index.html
 reinicia apache2 en ambos seguidores 
 DESPUES EN AMBOS SERVIDORES  
 sudo apt install keepalived -y
